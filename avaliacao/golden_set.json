@@ -1,0 +1,22 @@
+[
+  {
+    "pergunta": "Quais ingredientes são necessários para o bolo de cenoura?",
+    "resposta_esperada": "O bolo de cenoura leva cenoura, ovos, óleo, açúcar e farinha de trigo."
+  },
+  {
+    "pergunta": "Qual é o tempo de forno para o bolo de chocolate?",
+    "resposta_esperada": "O bolo de chocolate deve assar por aproximadamente 40 minutos a 180°C."
+  },
+  {
+    "pergunta": "Como fazer a cobertura de brigadeiro para bolo?",
+    "resposta_esperada": "A cobertura de brigadeiro é feita com leite condensado, chocolate em pó e manteiga."
+  },
+  {
+    "pergunta": "Qual receita de bolo é indicada para quem tem intolerância ao glúten?",
+    "resposta_esperada": "O bolo de laranja sem farinha de trigo é uma boa opção para intolerantes ao glúten."
+  },
+  {
+    "pergunta": "Preciso de uma receita de bolo rápida para festa hoje, o que você sugere?",
+    "resposta_esperada": "O bolo de liquidificador é uma ótima opção rápida, levando apenas 10 minutos de preparo."
+  }
+]
